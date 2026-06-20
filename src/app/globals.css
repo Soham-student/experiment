@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-secondary: #09090B;
+  
+  --color-iris-50: #F5F4FE;
+  --color-iris-100: #EDEBFC;
+  --color-iris-200: #DDD9FA;
+  --color-iris-300: #C4BCF6;
+  --color-iris-400: #A696EF;
+  --color-iris-500: #886CE6;
+  --color-iris-600: #7449DA;
+  --color-iris-700: #673AC7;
+  --color-iris-800: #5630A7;
+  --color-iris-900: #482989;
+  --color-iris-950: #2C195C;
+
+  --font-sans: var(--font-geist-sans), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Geist", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+}
+
+:root {
+  --background: #050505;
+  --foreground: #f5f4fe;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C195C;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #482989;
+}
+
+/* Glassmorphism base helper classes */
+.glass-panel {
+  background: rgba(9, 9, 11, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(9, 9, 11, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(221, 217, 250, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* Radial Glows */
+.ambient-glow {
+  background: radial-gradient(circle at center, rgba(136, 108, 230, 0.12) 0%, rgba(5, 5, 5, 0) 70%);
+}
+
+.ambient-glow-subtle {
+  background: radial-gradient(circle at center, rgba(116, 73, 218, 0.06) 0%, rgba(5, 5, 5, 0) 80%);
+}
